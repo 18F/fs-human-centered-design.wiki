@@ -1,6 +1,6 @@
 **Background**
  - [Executive summary]()  
- - [Project practices]()
+ - [Project practices](https://github.com/18F/fs-human-centered-design/blob/master/project-practices.md)
 
 **Ongoing updates**
  - [Timeline and deliverables]()
