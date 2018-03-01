@@ -1,5 +1,5 @@
 **Background**
- - [Executive summary](https://github.com/18F/fs-human-centered-design/wiki)  
+ - [Executive summary](https://github.com/18F/fs-human-centered-design/wiki/Executive-summary)  
  - [Project practices](https://github.com/18F/fs-human-centered-design/blob/master/project-practices.md)
 
 **Ongoing updates**
