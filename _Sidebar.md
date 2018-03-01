@@ -3,7 +3,7 @@
  - [Project practices](https://github.com/18F/fs-human-centered-design/blob/master/project-practices.md)
 
 **Ongoing updates**
- - [Timeline and deliverables]()
+ - [Timeline and deliverables](https://github.com/18F/fs-human-centered-design/wiki/Timeline-and-deliverables)
 
 **Additional resources**
  - [What is human centered design](https://github.com/18F/fs-human-centered-design/blob/master/nrm-hcd-jumpstart/Human-centered-design.pdf)
