@@ -11,7 +11,7 @@ Here is a high-level timeline of what we've been up to, and links to some of the
 - 2-day, in-person, [intensive training](https://github.com/18F/fs-human-centered-design/blob/master/docs/FS%20HCD%20workshop%20slides%20(1).pdf)
 
 **November-December** 
-- Participants read Practical UX Research, iterated on discovery plans, and participated in 1:1 coaching sessions
+- Participants read [Practical UX Research](https://play.google.com/store/books/details?id=jPOeDQAAQBAJ&source=productsearch&utm_source=HA_Desktop_US&utm_medium=SEM&utm_campaign=PLA&pcampaignid=MKTAD0930BO1&gclid=EAIaIQobChMIibbH5PDB2gIVisBkCh2FMg9UEAkYASABEgIAdvD_BwE&gclsrc=aw.ds&dclid=CKPn8ObwwdoCFUV9Ygod31YP_g), iterated on discovery plans, and participated in 1:1 coaching sessions
 
 **December 18, 2017**
  - Shifted from cohort model to more individualized 1:1 coaching
