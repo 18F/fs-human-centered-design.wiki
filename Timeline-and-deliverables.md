@@ -23,7 +23,7 @@ Here is a high-level timeline of what we've been up to, and links to some of the
 
 **February 2018** 
 - Optional session on [getting and maintaining stakeholder buy in](https://github.com/18F/fs-human-centered-design/blob/master/docs/NRM%20HCD%20-%20Staekeholder%20buy%20in.pdf) 
-- Answers to your data collection questions supplement[supplement](https://github.com/18F/fs-human-centered-design/blob/master/docs/Answers%20to%20your%20HCD%20Qs%20by%20research%20stage%20(1).pdf)
+- Answers to your data collection questions [supplement](https://github.com/18F/fs-human-centered-design/blob/master/docs/Answers%20to%20your%20HCD%20Qs%20by%20research%20stage%20(1).pdf)
 
 **March 2018** 
 - Informal presentation to PMO Supervisor
