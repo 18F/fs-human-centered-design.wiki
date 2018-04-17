@@ -27,7 +27,8 @@ Here is a high-level timeline of what we've been up to, and links to some of the
 
 **March 2018** 
 - Informal presentation to PMO Supervisor
-- PMO Supervisor invited to attend every-other weekly check-in with FS leadership. 
+- PMO Supervisor invited to attend every-other weekly check-in with FS leadership
+- Revisited project hypotheses and articulated some [new ones](https://github.com/18F/fs-human-centered-design/wiki/Hypotheses-revisited---March-2018)
 
 **April 2018** 
 - Remote workshop with Heritage application team ([presentation](https://github.com/18F/fs-human-centered-design/blob/master/docs/Heritage%20%26%2018F%20workshop.pdf) and [summary](https://github.com/18F/fs-human-centered-design/blob/master/docs/Heritage%20workshop%20summary.pdf))
