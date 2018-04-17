@@ -5,7 +5,7 @@ Here is a high-level timeline of what we've been up to, and links to some of the
 
 **October 2017**
  - Cadre members identified
- - 1:1 introductory interviews with cadre members [summary of observations]()
+ - 1:1 introductory interviews with cadre members [summary of observations](https://github.com/18F/fs-human-centered-design/wiki/Introductory-interviews---summary-of-Observations)
 
 **November 13-14, 2017** 
 - 2-day, in-person, [intensive training](https://github.com/18F/fs-human-centered-design/blob/master/docs/FS%20HCD%20workshop%20slides%20(1).pdf)
